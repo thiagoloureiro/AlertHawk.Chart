@@ -14,11 +14,11 @@ clickhouse:
   #   port: 8123
 
 image:
-  monitoring: thiagoguaru/alerthawk.monitoring:3.3.39
-  auth: thiagoguaru/alerthawk.authentication:3.3.36
-  notification: thiagoguaru/alerthawk.notification:3.3.36
-  metrics-api: thiagoguaru/alerthawk.metrics.api:3.3.35
-  finops-api: thiagoguaru/alerthawk.finops.api:3.3.46
+  monitoring: thiagoguaru/alerthawk.monitoring:3.3.40
+  auth: thiagoguaru/alerthawk.authentication:3.3.37
+  notification: thiagoguaru/alerthawk.notification:3.3.37
+  metrics-api: thiagoguaru/alerthawk.metrics.api:3.3.36
+  finops-api: thiagoguaru/alerthawk.finops.api:3.3.47
   ui: thiagoguaru/alerthawk.ui-demo-v2:3.3.62
 
 service:
