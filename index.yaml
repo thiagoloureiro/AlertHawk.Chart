@@ -2,8 +2,30 @@ apiVersion: v1
 entries:
   alerthawk:
   - apiVersion: v2
+    appVersion: 3.3.70
+    created: "2026-12-07T22:22:48.724501605Z"
+    dependencies:
+    - condition: clickhouse.enabled
+      name: clickhouse
+      repository: https://thiagoloureiro.github.io/clickhouse.chart/
+      version: '*'
+    description: AlertHawk Self-Hosted Monitoring Solution
+    digest: 0e29a37af87f873dc0b2a2f046e0d01d146ba406ce553c61f21b58138d7de73e
+    home: https://github.com/thiagoloureiro/AlertHawk.Chart
+    icon: https://raw.githubusercontent.com/thiagoloureiro/AlertHawk/main/logo.png
+    keywords:
+    - monitoring
+    - alerting
+    maintainers:
+    - email: thiagoguaru@me.com
+      name: Thiago Loureiro
+    name: alerthawk
+    urls:
+    - https://thiagoloureiro.github.io/AlertHawk.Chart/alerthawk-3.3.70.tgz
+    version: 3.3.70
+  - apiVersion: v2
     appVersion: 3.3.69
-    created: "2026-12-06T22:15:24.985548912Z"
+    created: "2026-12-07T22:22:48.722907869Z"
     dependencies:
     - condition: clickhouse.enabled
       name: clickhouse
@@ -23,16 +45,12 @@ entries:
     urls:
     - https://thiagoloureiro.github.io/AlertHawk.Chart/alerthawk-3.3.69.tgz
     version: 3.3.69
+  alerthawk-metrics-agent:
   - apiVersion: v2
-    appVersion: 3.3.68
-    created: "2026-12-06T22:15:24.984284655Z"
-    dependencies:
-    - condition: clickhouse.enabled
-      name: clickhouse
-      repository: https://thiagoloureiro.github.io/clickhouse.chart/
-      version: '*'
-    description: AlertHawk Self-Hosted Monitoring Solution
-    digest: f2c08d4550fae3bb0c9c19292520617f62cde0d608727379bfc0af8fdeae09f6
+    appVersion: 3.3.47
+    created: "2026-12-07T22:22:48.725140499Z"
+    description: AlertHawk Metrics Agent - Collects and sends Kubernetes metrics
+    digest: e1fba5a9b36e91e6dc91064a5d3c1b5e6b5b24e3ad2587cff479220d8b3a9e42
     home: https://github.com/thiagoloureiro/AlertHawk.Chart
     icon: https://raw.githubusercontent.com/thiagoloureiro/AlertHawk/main/logo.png
     keywords:
@@ -41,14 +59,13 @@ entries:
     maintainers:
     - email: thiagoguaru@me.com
       name: Thiago Loureiro
-    name: alerthawk
+    name: alerthawk-metrics-agent
     urls:
-    - https://thiagoloureiro.github.io/AlertHawk.Chart/alerthawk-3.3.68.tgz
-    version: 3.3.68
-  alerthawk-metrics-agent:
+    - https://thiagoloureiro.github.io/AlertHawk.Chart/alerthawk-metrics-agent-3.3.47.tgz
+    version: 3.3.47
   - apiVersion: v2
     appVersion: 3.3.46
-    created: "2026-12-06T22:15:24.986081546Z"
+    created: "2026-12-07T22:22:48.724839615Z"
     description: AlertHawk Metrics Agent - Collects and sends Kubernetes metrics
     digest: 6b3915693a4a143ee704145ce62d3e5c8b300b47b5ebd32a8a7c90843ad56c51
     home: https://github.com/thiagoloureiro/AlertHawk.Chart
@@ -63,11 +80,12 @@ entries:
     urls:
     - https://thiagoloureiro.github.io/AlertHawk.Chart/alerthawk-metrics-agent-3.3.46.tgz
     version: 3.3.46
+  alerthawk.agent:
   - apiVersion: v2
     appVersion: 3.3.45
-    created: "2026-12-06T22:15:24.985830467Z"
-    description: AlertHawk Metrics Agent - Collects and sends Kubernetes metrics
-    digest: e37d84c1a436bc5c52c788906cd1f74a05d23d7f0c7292c35479b96dbaf8c12a
+    created: "2026-12-07T22:22:48.725563907Z"
+    description: AlertHawk Monitoring Agent (monitoring service only)
+    digest: 6789a15e893a11aeb8b068e5b5860486a0a2f80228ba13855f7a54dba2aac98b
     home: https://github.com/thiagoloureiro/AlertHawk.Chart
     icon: https://raw.githubusercontent.com/thiagoloureiro/AlertHawk/main/logo.png
     keywords:
@@ -76,14 +94,13 @@ entries:
     maintainers:
     - email: thiagoguaru@me.com
       name: Thiago Loureiro
-    name: alerthawk-metrics-agent
+    name: alerthawk.agent
     urls:
-    - https://thiagoloureiro.github.io/AlertHawk.Chart/alerthawk-metrics-agent-3.3.45.tgz
+    - https://thiagoloureiro.github.io/AlertHawk.Chart/alerthawk.agent-3.3.45.tgz
     version: 3.3.45
-  alerthawk.agent:
   - apiVersion: v2
     appVersion: 3.3.43
-    created: "2026-12-06T22:15:24.986434278Z"
+    created: "2026-12-07T22:22:48.725370646Z"
     description: AlertHawk Monitoring Agent (monitoring service only)
     digest: 4b4844eb4f99ed52f19409c1182b67c637a7ad92de341c3784dc6816afb92fa1
     home: https://github.com/thiagoloureiro/AlertHawk.Chart
@@ -98,21 +115,4 @@ entries:
     urls:
     - https://thiagoloureiro.github.io/AlertHawk.Chart/alerthawk.agent-3.3.43.tgz
     version: 3.3.43
-  - apiVersion: v2
-    appVersion: 3.3.42
-    created: "2026-12-06T22:15:24.986258713Z"
-    description: AlertHawk Monitoring Agent (monitoring service only)
-    digest: c8fb5fb66cb09e6427a6d292d7cb691ea7f6abc7ac7abfa495e9ba98e41563f7
-    home: https://github.com/thiagoloureiro/AlertHawk.Chart
-    icon: https://raw.githubusercontent.com/thiagoloureiro/AlertHawk/main/logo.png
-    keywords:
-    - monitoring
-    - alerting
-    maintainers:
-    - email: thiagoguaru@me.com
-      name: Thiago Loureiro
-    name: alerthawk.agent
-    urls:
-    - https://thiagoloureiro.github.io/AlertHawk.Chart/alerthawk.agent-3.3.42.tgz
-    version: 3.3.42
-generated: "2026-12-06T22:15:24.982176273Z"
+generated: "2026-12-07T22:22:48.720043047Z"
