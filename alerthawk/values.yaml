@@ -15,10 +15,10 @@ clickhouse:
 
 image:
   monitoring: thiagoguaru/alerthawk.monitoring:3.3.45
-  auth: thiagoguaru/alerthawk.authentication:3.3.43
-  notification: thiagoguaru/alerthawk.notification:3.3.42
-  metrics-api: thiagoguaru/alerthawk.metrics.api:3.3.40
-  finops-api: thiagoguaru/alerthawk.finops.api:3.3.49
+  auth: thiagoguaru/alerthawk.authentication:3.3.44
+  notification: thiagoguaru/alerthawk.notification:3.3.43
+  metrics-api: thiagoguaru/alerthawk.metrics.api:3.3.41
+  finops-api: thiagoguaru/alerthawk.finops.api:3.3.50
   ui: thiagoguaru/alerthawk.ui-demo-v2:3.3.67
 
 service:
