@@ -124,6 +124,14 @@ questions:
     required: true
     group: "Environment Variables"
 
+  - variable: env.METRICS_API_KEY
+    label: "Metrics API Key"
+    description: "API key sent as X-Api-Key on ingest requests. Must match the Metrics API ApiKey."
+    type: string
+    default: ""
+    required: true
+    group: "Environment Variables"
+
   - variable: env.NAMESPACES_TO_WATCH
     label: "Namespaces to Watch"
     description: "Comma-separated list of namespaces to monitor for metrics (one per line or comma-separated)"

@@ -130,6 +130,7 @@ When `clickhouse.enabled` is `true`, configure the `CLICKHOUSE_CONNECTION_STRING
 - `QueueType`: Queue type (e.g., `RABBITMQ`, `SERVICEBUS`)
 - `ServiceBus__ConnectionString`: Azure Service Bus connection string
 - `ServiceBus__QueueName`: Service Bus queue name (default: `notifications`)
+- `ApiKey`: **Required for ingest** — shared secret; metrics agents send it as `X-Api-Key`
 
 #### monitoring
 
@@ -168,7 +169,6 @@ When `clickhouse.enabled` is `true`, configure the `CLICKHOUSE_CONNECTION_STRING
 - `smtpPassword`: SMTP password
 - `smtpFrom`: SMTP sender email address
 - `enableSsl`: Enable SSL for SMTP (boolean)
-- `MOBILE_API_KEY`: API key for mobile authentication
 - `DOTNET_SYSTEM_GLOBALIZATION_INVARIANT`: Disable globalization invariant mode (boolean)
 
 #### notification

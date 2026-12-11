@@ -64,7 +64,7 @@ Lightweight chart that runs only the monitoring agent service — useful when sc
 
 ### `alerthawk-metrics-agent`
 
-Collects Kubernetes cluster metrics and sends them to AlertHawk Metrics API.
+Collects Kubernetes cluster metrics and sends them to AlertHawk Metrics API. Set `METRICS_API_KEY` to the same value as `metrics-api.env.ApiKey` (sent as `X-Api-Key`).
 
 ## Prerequisites
 
@@ -213,6 +213,7 @@ When enabled, set `CLICKHOUSE_CONNECTION_STRING` in `metrics-api.env` (typically
 | `QueueType` | e.g. `RABBITMQ`, `SERVICEBUS` |
 | `ServiceBus__ConnectionString` | Azure Service Bus connection string |
 | `ServiceBus__QueueName` | Queue name (default: `notifications`) |
+| `ApiKey` | **Required for ingest.** Agents send this as `X-Api-Key` |
 
 #### monitoring
 
@@ -249,7 +250,6 @@ When enabled, set `CLICKHOUSE_CONNECTION_STRING` in `metrics-api.env` (typically
 | `DownstreamApi__Scopes` | e.g. `User.Read` |
 | `smtpHost` / `smtpPort` / `smtpUsername` / `smtpPassword` / `smtpFrom` | SMTP settings |
 | `enableSsl` | SMTP SSL (boolean) |
-| `MOBILE_API_KEY` | Mobile auth API key |
 | `DOTNET_SYSTEM_GLOBALIZATION_INVARIANT` | Globalization invariant mode (boolean) |
 
 #### notification

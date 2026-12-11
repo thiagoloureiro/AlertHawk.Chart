@@ -143,6 +143,10 @@
               "type": "string",
               "description": "Identity logger log level",
               "default": "Critical"
+            },
+            "ApiKey": {
+              "type": "string",
+              "description": "Required for ingest. Shared secret; metrics agents send it as X-Api-Key. Also accepted on selected read endpoints."
             }
           }
         }
@@ -509,10 +513,6 @@
               ],
               "description": "Disable .NET globalization",
               "default": "false"
-            },
-            "MOBILE_API_KEY": {
-              "type": "string",
-              "description": "Mobile API key"
             },
             "enableSsl": {
               "anyOf": [

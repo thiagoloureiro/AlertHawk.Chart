@@ -282,6 +282,11 @@
           "description": "Metrics API service URL where collected metrics will be sent",
           "default": ""
         },
+        "METRICS_API_KEY": {
+          "type": "string",
+          "description": "API key sent as X-Api-Key on ingest requests. Must match metrics-api ApiKey.",
+          "default": ""
+        },
         "COLLECT_LOGS": {
           "anyOf": [
             {"type": "boolean"},

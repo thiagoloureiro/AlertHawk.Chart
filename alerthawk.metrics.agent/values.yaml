@@ -64,6 +64,8 @@ env:
   # Required
   CLUSTER_NAME: "YOUR-CLUSTER-NAME"
   METRICS_API_URL: ""
+  # Must match metrics-api.env.ApiKey. Sent as X-Api-Key on ingest requests.
+  METRICS_API_KEY: ""
   
   # Optional - Collection settings
   METRICS_COLLECTION_INTERVAL_SECONDS: "40"

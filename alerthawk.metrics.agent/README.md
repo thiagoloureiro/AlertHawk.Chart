@@ -98,6 +98,9 @@ The following environment variables are required for the metrics agent to functi
   - Format: `http://service-name.namespace.svc.cluster.local:port`
   - Example: `http://alerthawk-metrics-api.alerthawk.svc.cluster.local:8080`
 
+- `METRICS_API_KEY`: **Required** - API key sent as `X-Api-Key` on ingest requests
+  - Must match `ApiKey` on the Metrics API (`metrics-api.env.ApiKey`)
+
 #### Optional Environment Variables
 
 - `METRICS_COLLECTION_INTERVAL_SECONDS`: Interval in seconds for collecting metrics from Kubernetes (default: `40`)
@@ -158,6 +161,7 @@ env:
   # Required
   CLUSTER_NAME: "aks-tools-01"
   METRICS_API_URL: "http://alerthawk-metrics-api.alerthawk.svc.cluster.local:8080"
+  METRICS_API_KEY: "your-metrics-api-key"
   
   # Optional - Collection settings
   METRICS_COLLECTION_INTERVAL_SECONDS: "40"
@@ -200,6 +204,7 @@ The AlertHawk Metrics Agent:
 ### Metrics not being collected
 
 - Verify the `METRICS_API_URL` is correct and accessible from the pod
+- Verify `METRICS_API_KEY` matches `ApiKey` on the Metrics API (`X-Api-Key`)
 - Check that the service account has proper permissions to read Kubernetes resources
 - Ensure the specified namespaces exist and are accessible
 
