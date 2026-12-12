@@ -5,7 +5,7 @@ replicas: 1
 # Image configuration
 image:
   repository: thiagoguaru/alerthawk.metrics
-  tag: "3.3.50"
+  tag: "3.3.51"
   pullPolicy: Always
 
 # Deployment strategy
