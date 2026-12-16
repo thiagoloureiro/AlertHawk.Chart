@@ -1,7 +1,7 @@
 nameOverride: ""
 
 image:
-  monitoring: thiagoguaru/alerthawk.monitoring:3.3.54
+  monitoring: thiagoguaru/alerthawk.monitoring:3.3.55
 
 monitoring:
   replicas: 1
