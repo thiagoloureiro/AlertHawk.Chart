@@ -18,7 +18,7 @@ image:
   auth: thiagoguaru/alerthawk.authentication:3.3.52
   notification: thiagoguaru/alerthawk.notification:3.3.50
   metrics-api: thiagoguaru/alerthawk.metrics.api:3.3.49
-  finops-api: thiagoguaru/alerthawk.finops.api:3.3.57
+  finops-api: thiagoguaru/alerthawk.finops.api:3.3.58
   ui: thiagoguaru/alerthawk.ui-demo-v2:3.3.75
 
 service:
